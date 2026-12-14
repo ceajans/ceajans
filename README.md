@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Dijital çözüm ve e-ticaret altyapı ortağınız</b><br>
-  Kurumsal web sitesi · e-ticaret · özel yazılım · WordPress · hız ve SEO · mobil uygulama · oyun geliştirme
+  Kurumsal web sitesi · e-ticaret · özel yazılım · WordPress · hız ve SEO · sosyal medya
 </p>
 
 <p align="center">
@@ -52,5 +52,5 @@ PHP · Laravel · WordPress · WHMCS · WiseCP · JavaScript · Godot · Python 
 
 ## İletişim
 
-Kurumsal web sitesi, e-ticaret, özel yazılım ya da hosting otomasyonu için: **[cea.net.tr](https://cea.net.tr)** ·
+Kurumsal web sitesi, e-ticaret, özel yazılım, SEO ya da sosyal medya için: **[cea.net.tr](https://cea.net.tr)** ·
 **[ceajans.com](https://ceajans.com)** · +90 541 139 32 97
